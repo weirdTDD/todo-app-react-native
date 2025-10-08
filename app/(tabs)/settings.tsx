@@ -1,12 +1,12 @@
 import { View, Text } from 'react-native'
 import React from 'react'
 
-const about = () => {
+const settingsScreen = () => {
   return (
     <View>
-      <Text>Hi, this is about screen</Text>
+      <Text>settingsScreen</Text>
     </View>
   )
 }
 
-export default about
+export default settingsScreen;

@@ -11,7 +11,7 @@ export default function Index() {
       }}
     >
       <Text>Edit app/index.tsx to edit this screen.</Text>
-      <Link className="text-blue-600" href= "/about">Visit about screen</Link>
+      <Link href="/settings">Go to settings</Link>
     </View>
   );
 }
